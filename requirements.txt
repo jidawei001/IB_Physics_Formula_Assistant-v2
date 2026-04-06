@@ -1,0 +1,6 @@
+gunicorn
+google-generativeai
+flask
+google-genai
+flask-sqlalchemy
+flask-login
